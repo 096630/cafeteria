@@ -1,0 +1,194 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap');
+
+body {
+  font-family: 'Playfair Display', serif;
+  margin: 0;
+  padding: 0;
+  background-image: url('cafe.jpeg'); /* Asegurate de que esta imagen sea oscura y antigua */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  color: #f5e6cc;
+}
+
+header {
+  background-color: #3b2f2f;
+  color: #fdfaf7;
+  padding: 20px;
+  text-align: center;
+}
+
+main {
+  padding: 20px;
+}
+
+/* Sección descripción */
+.descripcion {
+  background-color: rgba(43, 39, 35, 0.85);
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 900px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  color: #f5e6cc;
+}
+
+.marco {
+  text-align: center;
+}
+
+.imagen-descripcion {
+  max-width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.descripcion main {
+  margin-top: 20px;
+  white-space: pre-line;
+}
+
+.galeria-imagenes {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+.galeria-imagenes img {
+  width: 30%;
+  border-radius: 10px;
+  object-fit: cover;
+  filter: sepia(25%);
+  border: 2px solid #5e4b3c;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+}
+
+/* Estilos para los títulos de sección */
+section h2 {
+  color: #1f1c16;
+  border-bottom: 2px solid #a1886f;
+  padding-bottom: 6px;
+  margin-bottom: 15px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* Estilos menú (listas de precios) */
+.menu ul {
+  list-style: none;
+  padding: 0;
+  max-width: 600px;
+  margin: 0 auto 40px;
+}
+
+.menu li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 12px;
+  border-bottom: 1px solid #766c5c;
+  font-weight: 500;
+  color: #1f1c16;
+}
+
+.menu li span:first-child {
+  max-width: 70%;
+}
+
+/* Botones */
+button {
+  background-color: #6b4f3b;
+  color: #fdfaf7;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+  display: block;
+  margin: 20px auto 0;
+}
+
+button:hover {
+  background-color: #5a4031;
+}
+
+/* Sección reserva */
+.reserva {
+  background-color: rgba(43, 39, 35, 0.85);
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  color: #f5e6cc;
+}
+
+.reserva form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.reserva input {
+  padding: 10px;
+  background-color: #fdfaf7;
+  border: 1px solid #2b2b2b;
+  border-radius: 5px;
+  font-size: 1rem;
+  color: #2b2b2b;
+}
+
+.reserva input:focus {
+  outline: none;
+  border-color: #6b4f3b;
+  box-shadow: 0 0 5px #6b4f3b;
+}
+
+/* Sección ubicación */
+.ubicacion {
+  text-align: center;
+  margin: 40px auto;
+  color: #f5e6cc;
+}
+
+.ubicacion a {
+  text-decoration: none;
+  color: #1f1c16;
+  font-weight: bold;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.1rem;
+}
+
+.ubicacion a:hover {
+  color: #fdfaf7;
+}
+
+.icono {
+  width: 25px;
+  height: 25px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background-color: #2b2b2b;
+  padding: 15px;
+  color: #1f1c16;
+  margin-top: 60px;
+  font-size: 0.9rem;
+}
+
+/* Imagen global */
+img {
+  max-width: 100%;
+  border-radius: 8px;
+  border: 1px solid #5e4b3c;
+  filter: sepia(25%);
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
